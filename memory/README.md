@@ -1,15 +1,12 @@
 # Operational memory
 
-Non-obvious findings that would cost time to rediscover: environment quirks, failure causes, tool
-limitations, verified platform behavior. Open only the topic whose **Read when** line matches the task.
-
-How to add a finding: put it in the existing topic file if one fits, otherwise create one topic per file
-with `gist: "Read when: ..."` front matter. State the date, the observation, and the conditions; note when
-it may be obsolete. Correct a changed finding in place rather than appending a rival entry. No secrets,
-personal data, personal paths or raw logs.
+Record findings that would take time to rediscover. Use one topic per file
+and update it in place. Include the date, conditions, and when to recheck.
+Keep raw logs and private details out of the notes.
 
 <!-- BEGIN GENERATED CONTEXT INDEX -->
 
-<!-- No routed files yet. -->
+* [claude-entry-point.md](./claude-entry-point.md).
+  Read when: changing the CLAUDE.md import or diagnosing missing repository instructions in Claude Code.
 
 <!-- END GENERATED CONTEXT INDEX -->

@@ -1,9 +1,11 @@
 ---
-gist: "Read when: adding project, domain, task or identity content to an LLMRC document, or deciding what belongs in the behavioral layer."
+gist: "Read when: deciding which personal preferences belong in LLMRC.md and which details belong with the task."
 ---
 
-# Behavioral layer stays separate from context
+# Separate preferences from context
 
-**Decision.** LLMRC separates stable behavioral preferences from domain, project, task, and conversation context, so a personal interaction contract does not become a dump of project-specific facts. Personal identity narrative is kept separate from the stable behavioral layer.
-
-**Boundary.** LLMRC guides behavior; it does not replace repository instructions, domain policies, or task-specific requirements.
+Keep stable working preferences in [LLMRC.md](../../LLMRC.md). For example,
+asking for a traceable decision applies across domains. The regulation,
+records, and audience for a particular review belong with that review.
+Keeping those details local lets the same preferences travel without
+carrying personal history or project assumptions into unrelated work.

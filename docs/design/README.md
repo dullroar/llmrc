@@ -9,8 +9,8 @@ One durable design decision per file: the constraint, the choice, why, and what 
 <!-- BEGIN GENERATED CONTEXT INDEX -->
 
 * [behavior-separate-from-context.md](./behavior-separate-from-context.md).
-  Read when: adding project, domain, task or identity content to an LLMRC document, or deciding what belongs in the behavioral layer.
-* [portable-markdown-full-and-lite.md](./portable-markdown-full-and-lite.md).
-  Read when: changing the format of LLMRC.md or LLMRC-lite.md, their relative size, or the epistemic-labeling and auditability conventions.
+  Read when: deciding which personal preferences belong in LLMRC.md and which details belong with the task.
+* [portable-markdown.md](./portable-markdown.md).
+  Read when: changing the format, scope, or length of LLMRC.md.
 
 <!-- END GENERATED CONTEXT INDEX -->
